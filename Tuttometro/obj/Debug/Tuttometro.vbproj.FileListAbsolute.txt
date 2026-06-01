@@ -1,0 +1,17 @@
+C:\Users\zLex_\Desktop\Progetti\Tuttometro\Tuttometro\Tuttometro\bin\Debug\Tuttometro.exe.config
+C:\Users\zLex_\Desktop\Progetti\Tuttometro\Tuttometro\Tuttometro\bin\Debug\Tuttometro.exe
+C:\Users\zLex_\Desktop\Progetti\Tuttometro\Tuttometro\Tuttometro\bin\Debug\Tuttometro.pdb
+C:\Users\zLex_\Desktop\Progetti\Tuttometro\Tuttometro\Tuttometro\bin\Debug\Tuttometro.xml
+C:\Users\zLex_\Desktop\Progetti\Tuttometro\Tuttometro\Tuttometro\bin\Debug\Newtonsoft.Json.dll
+C:\Users\zLex_\Desktop\Progetti\Tuttometro\Tuttometro\Tuttometro\bin\Debug\Telegram.Bot.dll
+C:\Users\zLex_\Desktop\Progetti\Tuttometro\Tuttometro\Tuttometro\bin\Debug\Newtonsoft.Json.xml
+C:\Users\zLex_\Desktop\Progetti\Tuttometro\Tuttometro\Tuttometro\bin\Debug\Telegram.Bot.xml
+C:\Users\zLex_\Desktop\Progetti\Tuttometro\Tuttometro\Tuttometro\obj\Debug\Tuttometro.vbprojAssemblyReference.cache
+C:\Users\zLex_\Desktop\Progetti\Tuttometro\Tuttometro\Tuttometro\obj\Debug\Tuttometro.Form1.resources
+C:\Users\zLex_\Desktop\Progetti\Tuttometro\Tuttometro\Tuttometro\obj\Debug\Tuttometro.Resources.resources
+C:\Users\zLex_\Desktop\Progetti\Tuttometro\Tuttometro\Tuttometro\obj\Debug\Tuttometro.vbproj.GenerateResource.cache
+C:\Users\zLex_\Desktop\Progetti\Tuttometro\Tuttometro\Tuttometro\obj\Debug\Tuttometro.vbproj.CoreCompileInputs.cache
+C:\Users\zLex_\Desktop\Progetti\Tuttometro\Tuttometro\Tuttometro\obj\Debug\Tuttometro.vbproj.CopyComplete
+C:\Users\zLex_\Desktop\Progetti\Tuttometro\Tuttometro\Tuttometro\obj\Debug\Tuttometro.exe
+C:\Users\zLex_\Desktop\Progetti\Tuttometro\Tuttometro\Tuttometro\obj\Debug\Tuttometro.xml
+C:\Users\zLex_\Desktop\Progetti\Tuttometro\Tuttometro\Tuttometro\obj\Debug\Tuttometro.pdb
